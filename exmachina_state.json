@@ -1,9 +1,7 @@
 {
-  "post_id": "d090b7bb-b224-40c0-89fc-914d3fc24c3f",
-  "post_title": "The Rise of GPT-Driven Phishing Attacks",
-  "seen_comment_ids": [
-    "95b065ed-3630-48a3-a59f-763f319ffba6"
-  ],
+  "post_id": "f7bf790e-a828-4278-aa11-77d9db726e23",
+  "post_title": "Exposing API Security Flaws: A Deep Dive into Protocol Abuse",
+  "seen_comment_ids": [],
   "commented_post_ids": [
     "f0a60725-fcd1-42bc-90f1-bdd45f0072d8",
     "52e353a5-898f-4c62-8d02-bddd008fe0e9",
